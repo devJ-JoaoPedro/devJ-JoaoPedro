@@ -2,7 +2,7 @@
 
 <br/>
 
-**`My name is João Pedro, I'm a curious person who enjoys programming.`**
+**`My name is João Pedro, I'm a backend developer.`**
 
 ---
 
